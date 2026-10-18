@@ -53,12 +53,12 @@ I focus on the intersection of **low-level systems architecture** and **autonomo
 | 🛠️ | **Building** zero-dependency high-throughput web dashboards |
 | 🌐 | **Deploying** open-source code with real-world impact |
 
-### 💡 Key Project Builds
+### 💡 Highlights at a Glance
 
-- 🏎️ [**BMW i7 & FoodDrop**](https://github.com/tanmay119-pera/WEB-DEVELOPMENT-PROJECTS) — Production web apps with fluid UX & delivery engine
-- 🛡️ [**C Systems Suite**](https://github.com/tanmay119-pera/C-PROGRAMMING-FUNDAMENTALS) — 12 chapters & 10 builds: memory safety, pointers & sockets
-- 🐍 [**Python Automation**](https://github.com/tanmay119-pera/PYTHON-PROGRAMMING-FUNDAMENTALS) — 10 production pipelines, algorithms & automation
-- ⚡ [**Friday Framework**](https://github.com/tanmay119-pera/CSS-PROGRAMMING-FUNDAMENTALS) — Zero-dependency modular UI styling system
+- 🏎️ **Web & 3D:** BMW i7 WebGL Experience & FoodDrop Delivery Platform
+- 🛡️ **Systems:** 12-Chapter C Suite with 10 Memory-Safe Production Builds
+- 🐍 **Automation:** 10-Chapter Python Curriculum with 10 Production Pipelines
+- ⚡ **Framework:** Friday Framework Zero-Dependency Obsidian Dashboard
 
 </td>
 </tr>
@@ -345,6 +345,26 @@ I focus on the intersection of **low-level systems architecture** and **autonomo
 | 📅 **Meetup & Workshop Logger** | File I/O (<code>fopen</code>, <code>fputs</code>, <code>fgets</code>), record append/truncate | Persistent disk-backed logger with keyword retrieval and formatted CLI tables. |
 | 💳 **Financial Credit & Amortization Engine** | Floating-point arithmetic, structured CLI formatting, math library | Detailed loan EMI amortization schedule generator with interest tracking. |
 
+### 🐍 4. Python Production Automation & CLI Suites
+
+<p>
+  <i>Selected from the 10 production projects in the <a href="https://github.com/tanmay119-pera/PYTHON-PROGRAMMING-FUNDAMENTALS">PYTHON-PROGRAMMING-FUNDAMENTALS</a> repository:</i>
+</p>
+
+| Project | Python Pipeline Architecture | Key Deliverable |
+| :--- | :--- | :--- |
+| 📧 **Automated Bulk Email Dispatcher** | <code>smtplib</code>, <code>email.mime</code>, CSV stream parsing, error logging | Production pipeline dispatching personalized templated emails with audit logs. |
+| 💰 **Personal Finance & Expense Tracker** | File persistence (JSON/CSV), datetime analytics, transaction tagging | CLI budget tracker with monthly savings calculations and expense categorization. |
+| 🌲 **Recursive File-System Tree Explorer** | Recursive algorithms, <code>os</code>/<code>pathlib</code>, byte formatting | High-speed directory tree visualizer with deep size aggregation. |
+| 📱 **OOP Contact Directory** | Object-Oriented classes, encapsulation, search & validation | Clean CLI contact manager featuring search indexing and validation rules. |
+| ⛅ **Live Weather Checker Pipeline** | HTTP request simulation, JSON data parsing, CLI dashboards | Real-time weather and temperature data fetcher with clean CLI reports. |
+
+### 🌍 5. Civic & Environmental Impact Projects
+
+- 🤝 **KindLink — Delhi-NCR Food Rescue & Distribution Network:** A community platform coordinating surplus food pickups from commercial kitchens and events to deliver directly to local shelters, reducing food waste and hunger.
+- 🍃 **CERA — CleanAir & Urban Resilience Dashboard:** An open-source civic urban dashboard combining hyper-local air quality index (AQI) monitoring with coordinated carpooling routes to reduce vehicle emissions.
+
+---
 ## 🎯 AGENTIC AI & SYSTEMS ROADMAP
 
 <p align="center">
