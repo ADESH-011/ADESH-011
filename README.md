@@ -2,7 +2,7 @@
 <!-- HERO BANNER (WARM LIGHT CAFÉ AMBER & DARK ESPRESSO WALNUT)                 -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <p align="center">
-  <img src="./banner.png" alt="Tanmay - Agentic AI Developer & Systems Architect | Warm Café Ambient Banner" width="100%" />
+  <img src="./banner.png" alt="Tanmay - Agentic AI Developer & Systems Architect | Warm Golden Crystal & AI Neural Pattern Banner" width="100%" />
 </p>
 
 <!-- DYNAMIC TYPING SVG BANNER (WARM AMBER & GOLDEN GLOW) -->
@@ -41,6 +41,11 @@ I focus on the intersection of **low-level systems architecture** and **autonomo
 - ⚡ **Engineering Mindset:** Code that is fast, resilient, and built from first principles
 - ☕ **Deep Work Philosophy:** Quiet dedication, high-focus craft, and obsessive execution
 
+### 🎯 First-Principles Engineering
+- 🛠️ **Zero-Dependency Core:** Native execution without heavy `node_modules` or bloated runtimes
+- 🛡️ **Memory Safety & Profiling:** Leak-free C allocations, Valgrind verification & deterministic pipelines
+- 🤖 **Autonomous Multi-Agent Loops:** Orchestrating intelligent agents that execute reliable workflows
+
 </td>
 <td width="48%" valign="top">
 
@@ -61,6 +66,22 @@ I focus on the intersection of **low-level systems architecture** and **autonomo
 - 🐍 **Automation:** 10-Chapter Python Curriculum with 10 Production Pipelines
 - ⚡ **Framework:** Friday Framework Zero-Dependency Obsidian Dashboard
 
+### 🛠️ Projects I Made & Active Repositories
+
+- 🏎️ [**BMW i7 3D WebGL Showcase**](https://github.com/tanmay119-pera/WEB-DEVELOPMENT-PROJECTS) — 360° interactive luxury vehicle canvas with spatial soundscapes
+- 🎙️ [**FORGE Autonomous Voice AI**](#-autonomous-ai--real-time-intelligence) — Low-latency bi-directional voice co-pilot on Agora RTC & Gemini Live API
+- ⚡ [**Friday Framework Dashboard**](https://github.com/tanmay119-pera/CSS-PROGRAMMING-FUNDAMENTALS) — Zero-dependency cloud telemetry dashboard monitoring 24 shards
+- 🛡️ [**C Memory-Safe Systems Suite**](https://github.com/tanmay119-pera/C-PROGRAMMING-FUNDAMENTALS) — 10 production builds: heap profiling, vectors & Valgrind checks
+- 🍔 [**FoodDrop Delivery Engine**](https://github.com/tanmay119-pera/WEB-DEVELOPMENT-PROJECTS) — High-conversion on-demand food delivery platform with live cart logic
+- 🐍 [**Python Production CLI Suites**](https://github.com/tanmay119-pera/PYTHON-PROGRAMMING-FUNDAMENTALS) — 10 real-world automation tools: bulk emailers & finance trackers
+
+<p align="center">
+  <a href="https://github.com/tanmay119-pera/WEB-DEVELOPMENT-PROJECTS"><img src="https://img.shields.io/badge/BMW_i7-3D_WebGL-F59E0B?style=flat-square&labelColor=1C130D" /></a>
+  <a href="https://github.com/tanmay119-pera/CSS-PROGRAMMING-FUNDAMENTALS"><img src="https://img.shields.io/badge/Friday-Telemetry-F97316?style=flat-square&labelColor=1C130D" /></a>
+  <a href="https://github.com/tanmay119-pera/C-PROGRAMMING-FUNDAMENTALS"><img src="https://img.shields.io/badge/C_Suite-10_Builds-D97706?style=flat-square&labelColor=1C130D" /></a>
+  <a href="https://github.com/tanmay119-pera/PYTHON-PROGRAMMING-FUNDAMENTALS"><img src="https://img.shields.io/badge/Python-Automation-F59E0B?style=flat-square&labelColor=1C130D" /></a>
+</p>
+
 </td>
 </tr>
 </table>
@@ -72,6 +93,121 @@ I focus on the intersection of **low-level systems architecture** and **autonomo
   &nbsp;
   <img src="https://img.shields.io/badge/PHILOSOPHY-BUILD_FIRST_PRINCIPLES-D97706?style=for-the-badge&labelColor=1C130D" />
 </p>
+
+<!-- QUICK PROJECT LAUNCH BADGES -->
+<p align="center">
+  <a href="https://github.com/tanmay119-pera/WEB-DEVELOPMENT-PROJECTS"><img src="https://img.shields.io/badge/🏎️_Featured_Build-BMW_i7_3D_WebGL-F59E0B?style=for-the-badge&labelColor=1C130D" /></a>
+  &nbsp;
+  <a href="https://github.com/tanmay119-pera/CSS-PROGRAMMING-FUNDAMENTALS"><img src="https://img.shields.io/badge/⚡_Friday_Framework-Zero_Deps_Admin-F97316?style=for-the-badge&labelColor=1C130D" /></a>
+  &nbsp;
+  <a href="https://github.com/tanmay119-pera/C-PROGRAMMING-FUNDAMENTALS"><img src="https://img.shields.io/badge/🛡️_C_Systems-10_Memory_Safe_Builds-D97706?style=for-the-badge&labelColor=1C130D" /></a>
+  &nbsp;
+  <a href="https://github.com/tanmay119-pera/PYTHON-PROGRAMMING-FUNDAMENTALS"><img src="https://img.shields.io/badge/🐍_Python_CLI-10_Automation_Suites-F59E0B?style=for-the-badge&labelColor=1C130D" /></a>
+</p>
+
+<h3 align="center">🔥 What I Made — Signature Project Spotlight</h3>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="30%">Project & Domain</th>
+      <th width="48%">Core Architecture & Deliverables</th>
+      <th width="22%">Tech Stack & Repo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        🏎️ <strong><a href="https://github.com/tanmay119-pera/WEB-DEVELOPMENT-PROJECTS">BMW i7 3D WebGL</a></strong>
+        <br/>
+        <sub>Interactive Automotive Experience</sub>
+      </td>
+      <td>
+        Real-time 3D vehicle canvas with 360° orbit camera, metallic physically-based reflections, dynamic lighting, and spatial audio engine.
+      </td>
+      <td>
+        <a href="https://github.com/tanmay119-pera/WEB-DEVELOPMENT-PROJECTS"><img src="https://img.shields.io/badge/Three.js-WebGL-F59E0B?style=flat-square&labelColor=1C130D" /></a>
+        <br/>
+        <img src="https://img.shields.io/badge/React_18-Tailwind-F97316?style=flat-square&labelColor=1C130D" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        🎙️ <strong><a href="#-autonomous-ai--real-time-intelligence">FORGE Voice AI</a></strong>
+        <br/>
+        <sub>Low-Latency Conversational Agent</sub>
+      </td>
+      <td>
+        Bi-directional speech-to-speech AI co-pilot built on Agora SD-RTN and Gemini Multimodal Live API with autonomous tool calling.
+      </td>
+      <td>
+        <img src="https://img.shields.io/badge/Gemini_Live-Agora_RTC-F59E0B?style=flat-square&labelColor=1C130D" />
+        <br/>
+        <img src="https://img.shields.io/badge/WebSockets-FastAPI-D97706?style=flat-square&labelColor=1C130D" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        ⚡ <strong><a href="https://github.com/tanmay119-pera/CSS-PROGRAMMING-FUNDAMENTALS">Friday Framework</a></strong>
+        <br/>
+        <sub>Zero-Dependency Cloud Dashboard</sub>
+      </td>
+      <td>
+        Telemetry monitoring 24 cloud shards across Indian data zones. Pure CSS glassmorphism, sub-millisecond paint, and zero node_modules.
+      </td>
+      <td>
+        <a href="https://github.com/tanmay119-pera/CSS-PROGRAMMING-FUNDAMENTALS"><img src="https://img.shields.io/badge/Native_CSS3-Zero_Deps-F59E0B?style=flat-square&labelColor=1C130D" /></a>
+        <br/>
+        <img src="https://img.shields.io/badge/Vanilla_JS-ES6+-F97316?style=flat-square&labelColor=1C130D" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        🛡️ <strong><a href="https://github.com/tanmay119-pera/C-PROGRAMMING-FUNDAMENTALS">C Systems Suite</a></strong>
+        <br/>
+        <sub>12 Chapters & 10 Production Builds</sub>
+      </td>
+      <td>
+        Close-to-the-metal programming: dynamic heap allocators, contiguous vector databases, Valgrind memory leak profiling, and formatted CLI tables.
+      </td>
+      <td>
+        <a href="https://github.com/tanmay119-pera/C-PROGRAMMING-FUNDAMENTALS"><img src="https://img.shields.io/badge/C99%2FC11-Valgrind-F59E0B?style=flat-square&labelColor=1C130D" /></a>
+        <br/>
+        <img src="https://img.shields.io/badge/10_Builds-Memory_Safe-D97706?style=flat-square&labelColor=1C130D" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        🍔 <strong><a href="https://github.com/tanmay119-pera/WEB-DEVELOPMENT-PROJECTS">FoodDrop Platform</a></strong>
+        <br/>
+        <sub>On-Demand Food Delivery Engine</sub>
+      </td>
+      <td>
+        Responsive food commerce platform with live multi-vendor restaurant filtering, interactive price recalculations, and fluid checkout UX.
+      </td>
+      <td>
+        <a href="https://github.com/tanmay119-pera/WEB-DEVELOPMENT-PROJECTS"><img src="https://img.shields.io/badge/JavaScript-ES6+-F59E0B?style=flat-square&labelColor=1C130D" /></a>
+        <br/>
+        <img src="https://img.shields.io/badge/CSS_Grid-Flexbox-F97316?style=flat-square&labelColor=1C130D" />
+      </td>
+    </tr>
+    <tr>
+      <td>
+        🐍 <strong><a href="https://github.com/tanmay119-pera/PYTHON-PROGRAMMING-FUNDAMENTALS">Python CLI Automation</a></strong>
+        <br/>
+        <sub>10 Production Automation Suites</sub>
+      </td>
+      <td>
+        Production CLI tools: automated bulk email dispatcher with CSV stream parsing, personal finance trackers, and recursive file-system visualizers.
+      </td>
+      <td>
+        <a href="https://github.com/tanmay119-pera/PYTHON-PROGRAMMING-FUNDAMENTALS"><img src="https://img.shields.io/badge/Python_3-Automation-F59E0B?style=flat-square&labelColor=1C130D" /></a>
+        <br/>
+        <img src="https://img.shields.io/badge/10_Projects-Production-D97706?style=flat-square&labelColor=1C130D" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 ## 🛠️ TECH ARSENAL
@@ -426,5 +562,5 @@ I focus on the intersection of **low-level systems architecture** and **autonomo
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080C14,50:00D4FF,100:38BDF8&height=180&section=footer&text=%E2%9A%A1%20BUILDING%20THE%20FUTURE%20OF%20AGENTIC%20AI%20%E2%9A%A1&fontSize=22&fontAlignY=65&fontColor=FFFFFF&desc=Engineered%20with%20precision%20by%20Tanmay%20(Adesh%20Srivastava)&descSize=13&descAlignY=82&descAlign=50&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C130D,50:F59E0B,100:F97316&height=180&section=footer&text=%E2%9A%A1%20BUILDING%20THE%20FUTURE%20OF%20AGENTIC%20AI%20%E2%9A%A1&fontSize=22&fontAlignY=65&fontColor=FFFFFF&desc=Engineered%20with%20precision%20by%20Tanmay%20(Adesh%20Srivastava)&descSize=13&descAlignY=82&descAlign=50&animation=fadeIn" width="100%" />
 </p>
